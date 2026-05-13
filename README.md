@@ -1,15 +1,15 @@
 # Environment Setup Instructions:
 
-- this
+- 
 
-# Install Dependencies Instructions:
+# Installing Dependencies Instructions:
 
-- this
+- 
 
 # Files Overview:
 
-- this
+- 
 
 # Youtube Walkthrough:
 
-- this
+- 
