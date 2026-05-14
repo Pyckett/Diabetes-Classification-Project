@@ -4,10 +4,6 @@
 2. Create a virtual environment using `conda env create-f requirements.yml` or preferred environmnent manager
 3. Select your venv as the chosen kernel and run all to process experiment
 
-# Installing Dependencies Instructions:
-
-- 
-
 # Files Overview:
 
 - 
