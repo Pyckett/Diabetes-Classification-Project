@@ -1,1 +1,19 @@
+diabetes.csv:
 
+Pregnancies - Numerical Feature
+Glucose - Numerical Feature
+BloodPressure - Numerical Feature
+SkinThickness - Numerical Feature
+Insulin - Numerical Feature
+BMI - Numerical Feature
+DiabetesPedigreeFunction - Numerical Feature
+Age - Numerical Feature
+Outcome - Numerical Target
+
+iris.csv:
+
+sepal length (cm) - Numerical Feature
+sepal width (cm) - Numerical Feature
+petal length (cm) - Numerical Feature
+petal width (cm) - Numerical Feature
+target - Numerical Target

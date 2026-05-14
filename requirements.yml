@@ -1,1 +1,17 @@
-
+name: my_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy 
+  - matplotlib
+  - pandas
+  - flake8
+  - jupyter
+  - jupyterlab
+  - seaborn
+  - pip
+  - pip:
+    - black
+    - nbqa
+    - imbalanced-learn
