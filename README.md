@@ -12,4 +12,4 @@
 
 # Youtube Walkthrough:
 
-- 
+- https://www.youtube.com/watch?v=Dz19ZArJy0E
