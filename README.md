@@ -6,7 +6,9 @@
 
 # Files Overview:
 
-- 
+- Data - csv files
+- Model Analysis - Diabetes & Iris
+- Requirements - Enviroment Setup
 
 # Youtube Walkthrough:
 
